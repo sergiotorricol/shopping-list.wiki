@@ -1,4 +1,3 @@
-# Instalación
 Para poder compilar este programa es necesario tener instalado:
 * Angular
 * Node
