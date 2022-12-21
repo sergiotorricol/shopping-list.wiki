@@ -13,7 +13,7 @@ Descargue el archivo que se adapte a su sistema operativo:dx
 Siga el flujo presionando 'Next' para llegar a la instalación.
 Asimismo para intalar Angular solo será necesario ejecutar el comando:
 
-'npm install -g @angular/cli'
+`npm install -g @angular/cli
 
 Si es que ya se cuenta con estos se debe clonar el proyecto usando el siguiente comando:
 
