@@ -15,6 +15,15 @@ Asimismo para intalar Angular solo será necesario ejecutar el comando:
 
 `npm install -g @angular/cli
 
+Para comprobar la instalación de ambas herramientas se corre los siguientes ocmandos de manera individual en el CMD:
+* `npm --version`
+* `ng --version`
+
+Si al momento de su ejecución se nos muestra las versiones, significa que la instalación se realizó correctamente.
+
+![image](https://user-images.githubusercontent.com/37835479/208893458-23d7dc71-da77-460b-a3a8-a3b0ca47cdcb.png)
+
+
 Si es que ya se cuenta con estos se debe clonar el proyecto usando el siguiente comando:
 
 `git clone https://github.com/sergiotorricol/shopping-list.git`
